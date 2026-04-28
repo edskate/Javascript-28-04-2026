@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #eef5ff;
+            background-color: #07111d;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 24px;
+            background: radial-gradient(circle at top left, rgba(0, 150, 255, 0.18), transparent 22%),
+                        radial-gradient(circle at bottom right, rgba(0, 255, 180, 0.12), transparent 20%),
+                        #07111d;
+        }
+
+        .card {
+            width: min(100%, 700px);
+            padding: 32px;
+            border-radius: 24px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            box-shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: #56c3ff;
+            letter-spacing: 0.08em;
+        }
+
+        p {
+            margin: 0;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #cfe8ff;
+        }
+    </style>
+</head>
+<body>
+  
+
+    <div class="card">
+        <h1>Mensagem de Exemplo</h1>
+        <p>Esta é uma mensagem de exemplo.</p>
+    </div>
+
+    <script src="s.js">
+
+    </script>
+
+    <script>
+        const element = document.getElementById('Text');
+        element.textContent = 'Olá, Mundo !, a página foi corrigida com sucesso!';
+
+    </script>
+</body>
+</html>
